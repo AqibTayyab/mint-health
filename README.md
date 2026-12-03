@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="mint-health: "Is my laptop OK?" in one command." width="100%">
+<img src="assets/banner.svg" alt="mint-health: Is my laptop OK? in one command." width="100%">
 
 **A read-only health report plus a safe cleanup that never touches your files.**
 
